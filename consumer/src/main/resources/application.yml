@@ -1,0 +1,12 @@
+spring:
+  rabbitmq:
+    host: localhost # Yourvirtualmachine.IP
+    port: 5672 # Port
+    virtual-host: /hmall # VirtualHost
+    username: xzb # Username
+    password: REPLACE_AT_RUNTIME # Password
+logging:
+  pattern:
+    dateformat: MM-dd HH:mm:ss:SSS
+  level:
+    com.learninglab: debug
